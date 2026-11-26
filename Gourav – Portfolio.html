@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Gourav – Creative designer & video editor</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;700;900&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#f6f4f1;--surface:#ffffff;--text:#16171a;--muted:#5d5e66;--line:#d9d5cf;--accent:#8b1a22;--on-accent:#fff;
+  --display:"Archivo","Arial Black",Arial,sans-serif;--body:"DM Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
+  box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#121214;--surface:#1b1b1f;--text:#f2efea;--muted:#a3a3ab;--line:#33333a;--accent:#e0606a;--on-accent:#121214;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#121214;--surface:#1b1b1f;--text:#f2efea;--muted:#a3a3ab;--line:#33333a;--accent:#e0606a;--on-accent:#121214;color-scheme:dark}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font:400 17px/1.6 var(--body);-webkit-font-smoothing:antialiased}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.wrap{max-width:1080px;margin:0 auto;padding:0 24px}
+h1,h2,h3{font-family:var(--display);margin:0;line-height:1}
+/* hero */
+.hero{padding:72px 0 40px}
+.hero h1{font-weight:900;font-size:clamp(64px,17vw,210px);letter-spacing:-.04em;line-height:.85}
+.role{font-family:var(--display);font-weight:500;font-size:clamp(18px,3vw,28px);letter-spacing:.12em;margin:28px 0 6px;color:var(--text)}
+.tag{color:var(--muted);letter-spacing:.3em;font-size:14px;margin:0}
+.ruler{position:relative;height:44px;margin:48px 0 0;border-bottom:2px solid var(--text);
+  background:repeating-linear-gradient(90deg,var(--line) 0 1px,transparent 1px 12px) bottom/100% 10px no-repeat,
+             repeating-linear-gradient(90deg,var(--text) 0 1px,transparent 1px 60px) bottom/100% 20px no-repeat}
+.ruler i{position:absolute;top:0;bottom:-2px;left:0;width:2px;background:var(--accent);animation:play 2.4s cubic-bezier(.6,0,.2,1) .3s forwards}
+.ruler i::before{content:"";position:absolute;top:0;left:-6px;border:7px solid transparent;border-top:12px solid var(--accent);border-bottom:0}
+@keyframes play{to{left:calc(100% - 2px)}}
+@media (prefers-reduced-motion:reduce){.ruler i{animation:none;left:62%}}
+.contact{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px}
+.btn{display:inline-block;padding:12px 20px;border:2px solid var(--text);border-radius:2px;text-decoration:none;font-weight:700;font-size:16px}
+.btn.main{background:var(--accent);border-color:var(--accent);color:var(--on-accent)}
+.btn:hover{background:var(--text);border-color:var(--text);color:var(--bg)}
+/* sections */
+section{padding:72px 0;border-top:1px solid var(--line)}
+h2{font-weight:900;font-size:clamp(34px,6vw,56px);letter-spacing:-.02em;margin-bottom:40px}
+h2::after{content:"";display:block;width:56px;height:4px;background:var(--accent);margin-top:14px}
+.skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:36px 48px}
+.skills h3{font-size:19px;font-weight:700;margin-bottom:8px}
+.skills p{margin:0;color:var(--muted)}
+.job{display:grid;grid-template-columns:170px 1fr;gap:12px 32px;padding-bottom:48px}
+.job:last-child{padding-bottom:0}
+.when{font-weight:700;color:var(--accent)}
+.job-body{border-left:2px solid var(--line);padding-left:32px}
+.job h3{font-size:clamp(22px,3vw,30px);font-weight:700;letter-spacing:-.01em}
+.org{color:var(--muted);margin:6px 0 16px;font-size:18px}
+ul{margin:0;padding:0;list-style:none}
+li{position:relative;padding-left:22px;margin:0 0 9px}
+li::before{content:"";position:absolute;left:0;top:.7em;width:7px;height:7px;border-radius:50%;background:var(--accent)}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:56px}
+.two h2{font-size:clamp(28px,4.5vw,40px);margin-bottom:28px}
+.edu b{font-weight:700}
+footer{padding:64px 0 72px;border-top:1px solid var(--line)}
+footer h2{margin-bottom:24px}
+footer p{max-width:46ch;color:var(--muted);margin:0 0 8px}
+@media (max-width:720px){
+  .job{grid-template-columns:1fr}
+  .job-body{padding-left:20px}
+}
+</style>
+</head>
+<body>
+<header class="hero"><div class="wrap">
+  <h1>GOURAV</h1>
+  <p class="role">CREATIVE DESIGNER &amp; VIDEO EDITOR</p>
+  <p class="tag">DESIGN&nbsp; | &nbsp;EDIT&nbsp; | &nbsp;CREATE&nbsp; | &nbsp;STRATEGIZE</p>
+  <div class="ruler" aria-hidden="true"><i></i></div>
+  <div class="contact">
+    <a class="btn main" href="mailto:gouravjangra8119@gmail.com">gouravjangra8119@gmail.com</a>
+    <a class="btn" href="tel:+918209592727">8209592727</a>
+    <a class="btn" href="tel:+917878719253">7878719253</a>
+  </div>
+</div></header>
+
+<main>
+<section id="about"><div class="wrap">
+  <h2>About</h2>
+  <p style="max-width:62ch;font-size:20px;margin:0">I design brands and edit videos for YouTube and social media, with 3+ years of freelance experience. I plan the content, shoot it, cut it, and run the ads that put it in front of people. Based in India, working remotely.</p>
+</div></section>
+
+<section id="skills"><div class="wrap">
+  <h2>Skills</h2>
+  <div class="skills">
+    <div><h3>Graphic design</h3><p>Canva for logos, banners, thumbnails, posters, social media creatives, ad designs and more.</p></div>
+    <div><h3>Video editing</h3><p>Premiere Pro, CapCut, Final Cut, VN and VSDC for short-form and long-form content.</p></div>
+    <div><h3>Content strategy</h3><p>Scriptwriting, storytelling, audience retention optimization and ad strategy.</p></div>
+    <div><h3>AI tools</h3><p>Prompt engineering for design, content and automation.</p></div>
+    <div><h3>Social media growth</h3><p>Content planning, engagement strategy, brand positioning, ads and campaign management.</p></div>
+    <div><h3>Video shoot &amp; production</h3><p>On-site shooting, shot planning, B-roll capture, lighting basics and event coverage.</p></div>
+    <div><h3>Communication</h3><p>Client handling, presentations, requirement understanding and team collaboration.</p></div>
+  </div>
+</div></section>
+
+<section id="experience"><div class="wrap">
+  <h2>Experience</h2>
+  <article class="job">
+    <div class="when">Sep 2026 – Present</div>
+    <div class="job-body">
+      <h3>Remote Video Editor</h3><p class="org">Drivomate (Remote)</p>
+      <ul>
+        <li>Editing long-form and short-form videos for YouTube and social media platforms.</li>
+        <li>Working closely with the team on video strategy, storytelling and audience engagement.</li>
+        <li>Delivering high-quality, deadline-driven edits tailored to brand objectives.</li>
+        <li>Handling revisions and optimizing content for better reach and retention.</li>
+      </ul>
+    </div>
+  </article>
+  <article class="job">
+    <div class="when">Jul 2026 – Sep 2026</div>
+    <div class="job-body">
+      <h3>Social Media Manager, Graphic Designer &amp; Video Editor</h3><p class="org">Suraj School</p>
+      <ul>
+        <li>Managed and grew the school’s social media presence across Instagram, Facebook and YouTube.</li>
+        <li>Designed posters, banners, announcements and other creative materials.</li>
+        <li>Edited promotional videos, event highlights, reels and short-form content.</li>
+        <li>Planned and executed paid ad campaigns to increase admissions and brand awareness.</li>
+        <li>Shot and directed on-site video content including events, activities, student performances and campus life.</li>
+        <li>Developed content strategies aligned with the school’s vision and goals.</li>
+        <li>Improved engagement and online visibility through consistent and creative content.</li>
+      </ul>
+    </div>
+  </article>
+</div></section>
+
+<section id="highlights"><div class="wrap two">
+  <div>
+    <h2>Achievements</h2>
+    <ul>
+      <li>3+ years of freelance experience in digital design, branding and editing.</li>
+      <li>Worked with multiple known YouTubers on professional video editing.</li>
+      <li>Successfully managed and grew multiple social media accounts.</li>
+      <li>Executed ad campaigns that drove engagement and reach.</li>
+    </ul>
+  </div>
+  <div class="edu">
+    <h2>Qualifications</h2>
+    <ul>
+      <li><b>Class 12</b><br>Mount Heritage International School – 83%</li>
+      <li><b>Class 10</b><br>Presidency The International School – 72%</li>
+    </ul>
+  </div>
+</div></section>
+</main>
+
+<footer id="contact"><div class="wrap">
+  <h2>Let’s work together</h2>
+  <p>Need a video edited, a brand designed or a channel grown? Send me a message.</p>
+  <div class="contact">
+    <a class="btn main" href="mailto:gouravjangra8119@gmail.com">Email Gourav</a>
+    <a class="btn" href="tel:+918209592727">Call 8209592727</a>
+  </div>
+</div></footer>
+</body>
+</html>
